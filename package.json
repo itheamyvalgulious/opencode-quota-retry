@@ -1,0 +1,51 @@
+{
+  "name": "opencode-quota-retry",
+  "version": "2.0.0",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "ItheaValgulious",
+  "homepage": "https://github.com/itheamyvalgulious/opencode-quota-retry",
+  "repository": "github:itheamyvalgulious/opencode-quota-retry",
+  "bugs": "https://github.com/itheamyvalgulious/opencode-quota-retry/issues",
+  "description": "Conversation-scoped auto-retry for GPT 5h usage-limit failures: the sidebar switch binds to the current conversation (its session + subagent children) and only retries sessions that explicitly failed on quota, resending the last message at the reset time (or every 30min), undoing the failed exchange from the second retry onward. Sidebar switch + in-TUI toasts.",
+  "exports": {
+    ".": "./index.ts",
+    "./tui": "./tui.ts",
+    "./rpc": "./rpc.ts"
+  },
+  "files": [
+    "index.ts",
+    "tui.ts",
+    "rpc.ts",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE",
+    "tsconfig.json"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "quota",
+    "retry",
+    "rate-limit",
+    "usage-limit",
+    "gpt",
+    "codex"
+  ],
+  "peerDependencies": {
+    "@opentui/core": ">=0.5.14",
+    "@opentui/solid": ">=0.5.14",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "2.0.22",
+    "@opentui/core": "0.5.14",
+    "@opentui/solid": "0.5.14",
+    "@types/node": "^24",
+    "solid-js": "1.9.12",
+    "typescript": "^5.9"
+  }
+}
